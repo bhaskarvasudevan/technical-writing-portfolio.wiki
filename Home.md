@@ -5,14 +5,15 @@ Welcome to the technical-writing-portfolio wiki!
 This repository contains writing samples by Bhaskar Vasudevan.
 
 The writing samples:
-1. Factsheet - COVID-19 Factsheet.pdf
-1. Technical article - Technical article.pdf
+1. Factsheet - [COVID-19 Factsheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/02%20-%20COVID-19%20Factsheet.pdf)
+1. Technical article - [Collections in Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/03%20-%20Collections%20in%20Python.pdf)
 1. User Guides - 
-   1. WhatsApp Privacy User Guide.pdf
-   1. Zoom Workplace User Guide.pdf
+   1. [WhatsApp Privacy User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/04%20-%20WhatsApp%20Privacy%20User%20Guide.pdf)
+   1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/05%20-%20Zoom%20Workplace%20User%20Guide.pdf)
 1. Markdown -
-   1. zoom_workplace_user_guide.md
+   1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/06%20-%20zoom_workplace_user_guide.md)
 1. XML -
-   1. XML Sample.pdf
-1. Mindmap - Mindmap.pdf 
-1. Release Note - Release Note.pdf 
+   1. [XML Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/07%20-%20XML%20Sample.pdf)
+1. Mindmap - [Mindmap Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/08%20-%20Mindmap.pdf) 
+1. Release Note - [Release Note Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/09%20-%20Release%20Note.pdf)
+1. Technical report - [Emissions caused by data centers](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/10%20-%20Emissions%20caused%20by%20data%20centers.pdf)
