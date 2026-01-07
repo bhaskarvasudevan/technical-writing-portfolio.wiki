@@ -6,7 +6,10 @@ This repository contains writing samples by Bhaskar Vasudevan.
 
 The writing samples:
 1. Factsheet - [COVID-19 Factsheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/02%20-%20COVID-19%20Factsheet.pdf)
-1. Technical article - [Collections in Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/03%20-%20Collections%20in%20Python.pdf)
+1. Technical article - 
+   1. [Database normalization](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/12%20-%20Database%20normalization.docx)
+   1. [Java vs Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/13%20-%20Java%20vs%20Python.docx)
+   1. [Collections in Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/03%20-%20Collections%20in%20Python.pdf)
 1. User Guides - 
    1. [WhatsApp Privacy User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/04%20-%20WhatsApp%20Privacy%20User%20Guide.pdf)
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/05%20-%20Zoom%20Workplace%20User%20Guide.pdf)
