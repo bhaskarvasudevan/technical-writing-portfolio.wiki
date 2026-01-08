@@ -10,6 +10,7 @@ This guide walks you through the steps to install Coolify on an Ubuntu server an
 
 ## Note
 In this guide, you will see references to my server, DNS domain, and FQDNs in the screenshots. 
+I tested the steps on a Ubuntu 24.04 VM. 
 You will need to replace these for your setup.  
 * 46.62.217.177 is my server's IP address.
 * **_bhaskarvasudevan.in_** is my DNS domain.
