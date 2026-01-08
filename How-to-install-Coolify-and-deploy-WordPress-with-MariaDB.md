@@ -8,13 +8,21 @@ This guide walks you through the steps to install Coolify on an Ubuntu server an
 * Port 8000 accessible on the server (for Coolify)
 * DNS entries (A separate **A** record each for Coolify and WordPress) 
 
+## Note
+In this guide, you will see references to my server, DNS domain, and FQDNs in the screenshots. 
+You will need to replace these for your setup.  
+* 46.62.217.177 is my server's IP address.
+* **_bhaskarvasudevan.in_** is my DNS domain.
+* https://coolify.bhaskarvasudevan.in is the URL I use for my Coolify setup.
+* https://wordpress-mariadb.bhaskarvasudevan.in is the URL I use for my WordPress setup.
+
 ## 1. Prepare the Ubuntu server 
 1. Log in to your server via SSH as the root user. 
 ```
 ssh root@your-server-IP 
 ```
 
-2. Update the server. 
+2. Update the server. You want the server to be updated with the latest updates and patches before installing Docker and Coolify.
 ```
 sudo apt update && sudo apt upgrade -y 
 ```
@@ -195,7 +203,7 @@ http://your-server-IP:8000
 1. Make sure port 8000 on the server is accessible. 
 If not, check firewall settings. 
 
-2. **A** records set up on DNS take time to propagate. 
+2. **A** records set up on DNS can take from minutes to hours to propagate. 
 To confirm DNS resolution works as expected, run *nslookup* on the server and check if forward and reverse name lookups succeed.
 
 3. The SSL certificates associated with the Coolify URL and WordPress URL are self-signed.
