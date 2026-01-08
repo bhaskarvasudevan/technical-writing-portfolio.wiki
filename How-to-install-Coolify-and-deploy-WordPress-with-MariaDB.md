@@ -8,7 +8,7 @@ This guide walks you through the steps to install Coolify on an Ubuntu server an
 * DNS entries (A separate **A** record each for Coolify and WordPress) 
 
 ## 1. Prepare the Ubuntu server 
-1. Connect to your server via SSH as root.
+1. Log in to your server via SSH as the root user. 
 ```
 ssh root@your-server-IP 
 ```
@@ -24,7 +24,7 @@ reboot
 ``` 
 
 ## 2. Install Coolify
-1. Connect to your server via SSH as root.
+1. Log in to your server via SSH as the root user.
 ```
 ssh root@your-server-IP 
 ```
@@ -140,8 +140,15 @@ http://your-server-IP:8000
 
 
 ## 10. Log on to WordPress
-1. Wait for installation **success**.
+1. Wait for installation to succeed. 
+<img width="600" height="600" alt="wordpress_install_complete" src="https://github.com/user-attachments/assets/31297fa6-78a5-4f7b-ba5e-f9533cd64db3" />
+
 2. Click **Log In**. 
+<img width="600" height="600" alt="wordpress_login_page" src="https://github.com/user-attachments/assets/cb719083-9669-42b6-909a-f71a279a7c13" />
+
+3. You are logged in. 
+<img width="600" height="600" alt="logged_in_to_wordpress" src="https://github.com/user-attachments/assets/25809237-9be9-48f2-903d-6d784cb84407" />
+
 
 ## 11. Troubleshooting
 1. Make sure port 8000 on the server is accessible. 
