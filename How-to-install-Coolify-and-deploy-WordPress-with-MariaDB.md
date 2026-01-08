@@ -1,5 +1,3 @@
-# How to install Coolify and deploy WordPress with MariaDB 
-
 This guide walks you through the steps to install Coolify on an Ubuntu server and deploy WordPress with a MariaDB database. 
 
 ## Pre-requisites
