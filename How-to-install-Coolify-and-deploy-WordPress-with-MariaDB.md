@@ -2,10 +2,10 @@ This guide walks you through the steps to install Coolify on an Ubuntu server an
 
 ## Pre-requisites
 * A server running Ubuntu 24.04 
-* Root access to the server 
+* Root access to the server
 * A public IP address for the server
 * Port 8000 accessible on the server (for Coolify)
-* DNS entries (A separate A record each for Coolify and WordPress) 
+* DNS entries (A separate **A** record each for Coolify and WordPress) 
 
 ## 1. Prepare the Ubuntu server 
 1. Connect to your server via SSH as root.
@@ -29,7 +29,7 @@ reboot
 ssh root@your-server-IP 
 ```
 
-2. Install Coolify. 
+2. Install Coolify using the install script for self-hosting. 
 ```
 curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
 ```
@@ -40,7 +40,7 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
    * Set up Coolify and helper services as Docker containers
    * Configure the Docker network pool 
 
-4. Once completed, you will see a component summary:
+4. Once completed, you will see a component summary.
 
 
 ## 3. Access the Coolify web interface
@@ -68,10 +68,10 @@ http://your-server-IP:8000
    * Server Connection (SSH deployment)
    * Docker Environment (automated setup)
    * Project Structure (resource organization)
-2. Click Let's go!
+2. Click **Let's go!**
 
 ### 5.2 Choose server type
-1. Select This Machine (Quick Start option) to deploy on the server running Coolify.
+1. Select **This Machine (Quick Start option)** to deploy on the server running Coolify.
 
 ### 5.3 Create your first project
 1. Click **Create "My First Project"**
@@ -80,14 +80,14 @@ http://your-server-IP:8000
 
 ### 5.4 Setup complete
 1. Verify the configuration shows: 
-   * Server: localhost (host.docker.internal) 
-   * Project: My first project (Production environment ready)
-   * Docker Engine: Installed and running
+   * Server: _localhost (host.docker.internal)_
+   * Project: _My first project (Production environment ready)_
+   * Docker Engine: _Installed and running_
 2. Click **Deploy Your First Resource** or **Go to Dashboard**
 
 ### 5.5 Modify settings 
 1. Click **Settings** 
-2. Enter the complete URL (https://<coolify.FQDN>) for Coolify in the **Domain** field. (e.g., https://coolify.your.domain) 
+2. Enter the complete URL for Coolify (https://<coolify.FQDN>) in the **Domain** field. (e.g., https://coolify.your.domain) 
 3. Enter a name in the **Name** field. (e.g., coolify)
 4. Click **Save**. 
 5. You will see **Success (Instance settings updated successfully!)**. 
@@ -107,7 +107,7 @@ http://your-server-IP:8000
 1. The configuration page will display.
 2. Navigate to General -> Services -> WordPress. 
 3. Click **Edit** next to the URL. 
-4. In **Edit Domains**, enter the complete URL (https://<wordpress.FQDN>) for WordPress. (e.g., https://wordpress.your.domain)
+4. In **Edit Domains**, enter the complete URL for WordPress (https://<wordpress.FQDN>). (e.g., https://wordpress.your.domain)
 5. Click **Save** to save the URL. 
 6. Click **X** on the top right-hand side to close the dialog.  
 
@@ -124,7 +124,7 @@ http://your-server-IP:8000
 
 ## 8. Access your WordPress site
 1. Once deployed, the service status will change from "Exited" to "Running".
-2. Find your WordPress URL in the Links or the Services section:
+2. Find your WordPress URL in the Links or the Services section.
 3. Open a web browser and navigate to **https://<wordpress.FQDN>** (e.g., https://wordpress.your.domain/)
 
 ## 9. Install WordPress
@@ -143,6 +143,11 @@ http://your-server-IP:8000
 1. Wait for installation **success**.
 2. Click **Log In**. 
 
+## 11. Troubleshooting
+1. Make sure port 8000 on the server is accessible. If not, check firewall settings. 
+2. *A* records set up on DNS take time to propagate. 
+To confirm DNS resolution works as expected, run *nslookup* on the server and check if forward and reverse name lookups succeed.
+3. The SSL certificates associated with the Coolify URL and WordPress URL are self-signed. They are not CA-signed. You may notice browser warnings preventing you from accessing the URLs. Access the URLs using a different browser, e.g., Firefox, for testing purposes. 
 
 
 
