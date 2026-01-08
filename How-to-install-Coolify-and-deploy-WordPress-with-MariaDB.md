@@ -41,6 +41,8 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
    * Set up Coolify and helper services as Docker containers
    * Configure the Docker network pool 
 
+![Coolify install completed](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/coolify_install_completed.png)
+
 4. Once completed, you will see a component summary.
 
 
@@ -102,12 +104,16 @@ http://your-server-IP:8000
 4. Click **Save**. 
 5. You will see **Success (Instance settings updated successfully!)**. 
 
+![Specify https Coolify URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/specify_https_coolify_url_and_name.png)
+
 ## 6. Deploy WordPress with MariaDB
 
 ### 6.1 Create New Resource
 1. Click **Dashboard**.
 2. Select **My first project**.
 3. Click **+ New Resource**. 
+
+![Add New Resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/click_add_resource.png)
 
 ### 6.2 Select WordPress template
 1. In the search box, type **WordPress**.
@@ -121,9 +127,16 @@ http://your-server-IP:8000
 1. The configuration page will display.
 2. Navigate to General -> Services -> WordPress. 
 3. Click **Edit** next to the URL. 
-4. In **Edit Domains**, enter the complete URL for WordPress (https://<wordpress.FQDN>). (e.g., https://wordpress.your.domain)
+
+![Edit default WordPress URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/edit_default_wordpress_url_1.png)
+
+4. In **Edit Domains**, enter the complete URL for WordPress (https://<wordpress.FQDN>). (e.g., https://wordpress.your.domain) 
+
+![Enter WordPress FQDN](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/specify_https_wordpress_url.png)
+
 5. Click **Save** to save the URL. 
 6. Click **X** on the top right-hand side to close the dialog.  
+
 
 ## 7. Deploy the service
 1. Click the Deploy button in the top-right corner.
@@ -138,6 +151,8 @@ http://your-server-IP:8000
    * WordPress image download
    * MariaDB image download
    * Container startup
+
+![WordPress MariaDB Service Startup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/wordpress_mariadb_service_startup.png)
 
 ## 8. Access your WordPress site
 1. Once deployed, the service status will change from "Exited" to "Running".
