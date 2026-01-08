@@ -1,3 +1,4 @@
+Coolify is a simple self-hosting platform that lets you install applications such as WordPress on your own servers with minimal effort. 
 This guide walks you through the steps to install Coolify on an Ubuntu server and deploy WordPress with a MariaDB database. 
 
 ## Pre-requisites
@@ -29,7 +30,7 @@ reboot
 ssh root@your-server-IP 
 ```
 
-2. Install Coolify using the install script for self-hosting. 
+2. Install Coolify using the install script for self-hosting. This step can take a few minutes. 
 ```
 curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
 ```
