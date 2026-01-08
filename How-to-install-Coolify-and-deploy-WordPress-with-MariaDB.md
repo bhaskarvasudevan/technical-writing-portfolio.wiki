@@ -1,4 +1,4 @@
-Coolify is a simple self-hosting platform that lets you install applications such as WordPress on your own servers with minimal effort. 
+Coolify is a simple self-hosting platform that helps install applications like WordPress on your own servers with minimal effort. 
 This guide walks you through the steps to install Coolify on an Ubuntu server and deploy WordPress with a MariaDB database. 
 
 ## Pre-requisites
@@ -19,7 +19,7 @@ ssh root@your-server-IP
 sudo apt update && sudo apt upgrade -y 
 ```
 
-3. Wait for the update to complete. Reboot the server. 
+3. Wait for the update to complete. Reboot the server. This is good practice and improves the reliability of subsequent steps. 
 ```
 reboot
 ``` 
@@ -50,8 +50,8 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
 ```
 http://your-server-IP:8000 
 ```
-
 2. You will be redirected to the registration page.
+
 
 
 ## 4. Set up the Coolify admin account
@@ -59,8 +59,9 @@ http://your-server-IP:8000
    * Name: Your full name
    * Email address: Your email address
    * Password: _Min 8 characters with uppercase, lowercase, number, and symbol_
-
 2. Click **Create Account**. 
+
+![Wordpress root user setup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/coolify_root_user_setup.png)
 
 ## 5. Complete the initial setup
 
@@ -71,13 +72,19 @@ http://your-server-IP:8000
    * Project Structure (resource organization)
 2. Click **Let's go!**
 
+![Coolify lets go](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/click_coolify_lets_go.png)
+
 ### 5.2 Choose server type
 1. Select **This Machine (Quick Start option)** to deploy on the server running Coolify.
+
+![Select this machine](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/select_this_machine_quick_start.png)
 
 ### 5.3 Create your first project
 1. Click **Create "My First Project"**
 
    This creates a project with a default production environment to organize your applications.  
+
+![Create my first project](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/create_my_first_project.png)
 
 ### 5.4 Setup complete
 1. Verify the configuration shows: 
@@ -85,6 +92,8 @@ http://your-server-IP:8000
    * Project: _My first project (Production environment ready)_
    * Docker Engine: _Installed and running_
 2. Click **Deploy Your First Resource** or **Go to Dashboard**
+
+![Deploy your first resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/deploy_your_first_resource.png)
 
 ### 5.5 Modify settings 
 1. Click **Settings** 
@@ -104,6 +113,10 @@ http://your-server-IP:8000
 1. In the search box, type **WordPress**.
 2. In the search results, click **WordPress with MariaDB**. 
 
+![Select WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/select_wordpress_with_mariadb.png)
+
+
+
 ### 6.3 Configure the service URL 
 1. The configuration page will display.
 2. Navigate to General -> Services -> WordPress. 
@@ -114,6 +127,9 @@ http://your-server-IP:8000
 
 ## 7. Deploy the service
 1. Click the Deploy button in the top-right corner.
+
+![Deploy WordPress MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/deploy_wordpress_mariadb.png)
+
 2. A Service Startup modal will appear showing deployment logs:
    * Docker images are being downloaded
    * Layers being extracted
@@ -131,11 +147,17 @@ http://your-server-IP:8000
 ## 9. Install WordPress
 1. Select **English (United States)**.
 2. Click **Continue**.
+
+![WordPress language selection](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/wordpress_language_selection.png)
+
 3. Fill in the installation form.
    * Site title: Title for your site. (e.g., myblogsite) 
    * Username: admin username (e.g., **admin**)
    * Password: Click **Hide**. Then enter the password. 
    * Your email: Your email address
+
+![WordPress installation form](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/wordpress_install_form.png)
+
 4. Click **Install WordPress**. 
 5. Installation completes. 
 
@@ -143,16 +165,16 @@ http://your-server-IP:8000
 ## 10. Log on to WordPress
 1. Wait for installation to succeed. 
 
+![WordPress installation complete](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/wordpress_install_complete.png)
 
 
 2. Click **Log In**. 
 
-
+![WordPress login page](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/wordpress_login_page.png)
 
 3. You are logged in. 
 
-
-
+![Logged on to WordPress](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/logged_in_to_wordpress.png)
 
 ## 11. Troubleshooting
 1. Make sure port 8000 on the server is accessible. 
