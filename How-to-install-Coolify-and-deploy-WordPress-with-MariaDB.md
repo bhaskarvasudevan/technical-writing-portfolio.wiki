@@ -144,10 +144,15 @@ http://your-server-IP:8000
 2. Click **Log In**. 
 
 ## 11. Troubleshooting
-1. Make sure port 8000 on the server is accessible. If not, check firewall settings. 
-2. *A* records set up on DNS take time to propagate. 
+1. Make sure port 8000 on the server is accessible. 
+If not, check firewall settings. 
+
+2. **A** records set up on DNS take time to propagate. 
 To confirm DNS resolution works as expected, run *nslookup* on the server and check if forward and reverse name lookups succeed.
-3. The SSL certificates associated with the Coolify URL and WordPress URL are self-signed. They are not CA-signed. You may notice browser warnings preventing you from accessing the URLs. Access the URLs using a different browser, e.g., Firefox, for testing purposes. 
+
+3. The SSL certificates associated with the Coolify URL and WordPress URL are self-signed.
+They are not CA-signed. 
+If browser warnings prevent you from accessing the URLs, try a different browser, e.g., Firefox, for testing purposes. 
 
 
 
