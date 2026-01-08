@@ -38,7 +38,7 @@ reboot
 ssh root@your-server-IP 
 ```
 
-2. Install Coolify using the install script for self-hosting. This step can take a few minutes. 
+2. Now, install Coolify using the install script for self-hosting. This step can take a few minutes. 
 ```
 curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
 ```
@@ -97,11 +97,11 @@ http://your-server-IP:8000
 ![Create my first project](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/create_my_first_project.png)
 
 ### 5.4 Setup complete
-1. Verify the configuration shows: 
+1. **Verify the configuration** shows: 
    * Server: _localhost (host.docker.internal)_
    * Project: _My first project (Production environment ready)_
    * Docker Engine: _Installed and running_
-2. Click **Deploy Your First Resource** or **Go to Dashboard**
+2. Click **Deploy Your First Resource** or **Go to Dashboard**. Both take you to the dashboard. 
 
 ![Deploy your first resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/deploy_your_first_resource.png)
 
