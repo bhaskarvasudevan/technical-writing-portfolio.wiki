@@ -9,7 +9,7 @@ This guide walks you through the steps to install Coolify on an Ubuntu server an
 * Port 8000 accessible on the server (for Coolify)
 * DNS entries (A separate A record each for Coolify and WordPress) 
 
-## Step 1: Prepare the Ubuntu server 
+## 1. Prepare the Ubuntu server 
 1. Connect to your server via SSH as root.
 ```
 ssh root@your-server-IP 
@@ -25,7 +25,7 @@ sudo apt update && sudo apt upgrade -y
 reboot
 ``` 
 
-## Step 2: Install Coolify
+## 2. Install Coolify
 1. Connect to your server via SSH as root.
 ```
 ssh root@your-server-IP 
@@ -45,7 +45,7 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
 4. Once completed, you will see a component summary:
 
 
-## Step 3: Access the Coolify web interface
+## 3. Access the Coolify web interface
 
 1. Open your web browser and navigate to:`
 ```
@@ -55,7 +55,7 @@ http://your-server-IP:8000
 2. You will be redirected to the registration page.
 
 
-## Step 4: Set up the Coolify admin account
+## 4. Set up the Coolify admin account
 1. Fill in the root user setup form
    * Name: Your full name
    * Email address: Your email address
@@ -63,7 +63,7 @@ http://your-server-IP:8000
 
 2. Click **Create Account**. 
 
-## Step 5: Complete the initial setup
+## 5. Complete the initial setup
 
 ### 5.1 Welcome screen
 1. Review what will be configured:
@@ -94,7 +94,7 @@ http://your-server-IP:8000
 4. Click **Save**. 
 5. You will see **Success (Instance settings updated successfully!)**. 
 
-## Step 6: Deploy WordPress with MariaDB
+## 6. Deploy WordPress with MariaDB
 
 ### 6.1 Create New Resource
 1. Click **Dashboard**.
@@ -113,7 +113,7 @@ http://your-server-IP:8000
 5. Click **Save** to save the URL. 
 6. Click **X** on the top right-hand side to close the dialog.  
 
-## Step 7: Deploy the service
+## 7. Deploy the service
 1. Click the Deploy button in the top-right corner.
 2. A Service Startup modal will appear showing deployment logs:
    * Docker images are being downloaded
@@ -124,12 +124,12 @@ http://your-server-IP:8000
    * MariaDB image download
    * Container startup
 
-## Step8: Access your WordPress site
+## 8. Access your WordPress site
 1. Once deployed, the service status will change from "Exited" to "Running".
 2. Find your WordPress URL in the Links or the Services section:
 3. Open a web browser and navigate to **https://<wordpress.FQDN>** (e.g., https://wordpress.your.domain/)
 
-## Step9: Install WordPress
+## 9. Install WordPress
 1. Select **English (United States)**.
 2. Click **Continue**.
 3. Fill in the installation form.
@@ -141,7 +141,7 @@ http://your-server-IP:8000
 5. Installation completes. 
 
 
-## Step10: Log on to WordPress
+## 10. Log on to WordPress
 1. Wait for installation **success**.
 2. Click **Log In**. 
 
