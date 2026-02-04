@@ -50,7 +50,7 @@ curl -fsSL https://cdn.coollabs.io/coolify/install.sh | sudo bash
    * Set up Coolify and helper services as Docker containers
    * Configure the Docker network pool 
 
-![Coolify install completed](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/coolify_install_completed.png)
+![Coolify install completed](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/coolify_install_completed.png)
 
 4. Once completed, you will see a component summary.
 
@@ -72,7 +72,7 @@ http://your-server-IP:8000
    * Password: _Min 8 characters with uppercase, lowercase, number, and symbol_
 2. Click **Create Account**. 
 
-![Wordpress root user setup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/coolify_root_user_setup.png)
+![Wordpress root user setup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/coolify_root_user_setup.png)
 
 ## 5. Complete the initial setup
 
@@ -83,19 +83,19 @@ http://your-server-IP:8000
    * Project Structure (resource organization)
 2. Click **Let's go!**
 
-![Coolify lets go](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/click_coolify_lets_go.png)
+![Coolify lets go](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/click_coolify_lets_go.png)
 
 ### 5.2 Choose server type
 1. Select **This Machine (Quick Start option)** to deploy on the server running Coolify.
 
-![Select this machine](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/select_this_machine_quick_start.png)
+![Select this machine](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/select_this_machine_quick_start.png)
 
 ### 5.3 Create your first project
 1. Click **Create "My First Project"**
 
    This creates a project with a default production environment to organize your applications.  
 
-![Create my first project](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/create_my_first_project.png)
+![Create my first project](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/create_my_first_project.png)
 
 ### 5.4 Setup complete
 1. **Verify the configuration** shows: 
@@ -104,7 +104,7 @@ http://your-server-IP:8000
    * Docker Engine: _Installed and running_
 2. Click **Deploy Your First Resource** or **Go to Dashboard**. Both take you to the dashboard. 
 
-![Deploy your first resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/deploy_your_first_resource.png)
+![Deploy your first resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/deploy_your_first_resource.png)
 
 ### 5.5 Modify settings 
 1. Click **Settings** 
@@ -113,7 +113,7 @@ http://your-server-IP:8000
 4. Click **Save**. 
 5. You will see **Success (Instance settings updated successfully!)**. 
 
-![Specify https Coolify URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/specify_https_coolify_url_and_name.png)
+![Specify https Coolify URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/specify_https_coolify_url_and_name.png)
 
 ## 6. Deploy WordPress with MariaDB
 
@@ -122,13 +122,13 @@ http://your-server-IP:8000
 2. Select **My first project**.
 3. Click **+ New Resource**. 
 
-![Add New Resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/click_add_resource.png)
+![Add New Resource](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/click_add_resource.png)
 
 ### 6.2 Select WordPress template
 1. In the search box, type **WordPress**.
 2. In the search results, click **WordPress with MariaDB**. 
 
-![Select WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/select_wordpress_with_mariadb.png)
+![Select WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/select_wordpress_with_mariadb.png)
 
 
 
@@ -137,11 +137,11 @@ http://your-server-IP:8000
 2. Navigate to General -> Services -> WordPress. 
 3. Click **Edit** next to the URL. 
 
-![Edit default WordPress URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/edit_default_wordpress_url_1.png)
+![Edit default WordPress URL](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/edit_default_wordpress_url_1.png)
 
 4. In **Edit Domains**, enter the complete URL for WordPress (https://<wordpress.FQDN>). (e.g., https://wordpress.your.domain) 
 
-![Enter WordPress FQDN](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/specify_https_wordpress_url.png)
+![Enter WordPress FQDN](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/specify_https_wordpress_url.png)
 
 5. Click **Save** to save the URL. 
 6. Click **X** on the top right-hand side to close the dialog.  
@@ -150,7 +150,7 @@ http://your-server-IP:8000
 ## 7. Deploy the service
 1. Click the Deploy button in the top-right corner.
 
-![Deploy WordPress MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/deploy_wordpress_mariadb.png)
+![Deploy WordPress MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/deploy_wordpress_mariadb.png)
 
 2. A Service Startup modal will appear showing deployment logs:
    * Docker images are being downloaded
@@ -161,7 +161,7 @@ http://your-server-IP:8000
    * MariaDB image download
    * Container startup
 
-![WordPress MariaDB Service Startup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/wordpress_mariadb_service_startup.png)
+![WordPress MariaDB Service Startup](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/wordpress_mariadb_service_startup.png)
 
 ## 8. Access your WordPress site
 1. Once deployed, the service status will change from "Exited" to "Running".
@@ -172,7 +172,7 @@ http://your-server-IP:8000
 1. Select **English (United States)**.
 2. Click **Continue**.
 
-![WordPress language selection](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/wordpress_language_selection.png)
+![WordPress language selection](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/wordpress_language_selection.png)
 
 3. Fill in the installation form.
    * Site title: Title for your site. (e.g., myblogsite) 
@@ -180,7 +180,7 @@ http://your-server-IP:8000
    * Password: Click **Hide**. Then enter the password. 
    * Your email: Your email address
 
-![WordPress installation form](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/wordpress_install_form.png)
+![WordPress installation form](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/wordpress_install_form.png)
 
 4. Click **Install WordPress**. 
 5. Installation completes. 
@@ -189,16 +189,16 @@ http://your-server-IP:8000
 ## 10. Log on to WordPress
 1. Wait for installation to succeed. 
 
-![WordPress installation complete](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/wordpress_install_complete.png)
+![WordPress installation complete](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/wordpress_install_complete.png)
 
 
 2. Click **Log In**. 
 
-![WordPress login page](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/wordpress_login_page.png)
+![WordPress login page](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/wordpress_login_page.png)
 
 3. You are logged in. 
 
-![Logged on to WordPress](https://github.com/bhaskarvasudevan/technical-writing-portfolio/images/blob/main/logged_in_to_wordpress.png)
+![Logged on to WordPress](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/images/logged_in_to_wordpress.png)
 
 ## 11. Troubleshooting
 1. Make sure port 8000 on the server is accessible. 
