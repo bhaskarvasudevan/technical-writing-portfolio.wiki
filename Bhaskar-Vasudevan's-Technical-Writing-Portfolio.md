@@ -14,7 +14,7 @@ The writing samples:
    1. [WhatsApp Privacy User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/04%20-%20WhatsApp%20Privacy%20User%20Guide.pdf)
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/05%20-%20Zoom%20Workplace%20User%20Guide.pdf)
 1. Installation guide -
-   1. [Install Coolify and deploy WordPress with MariaDB on a virtual private server](https://github.com/bhaskarvasudevan/technical-writing-portfolio/wiki/How-to-install-Coolify-and-deploy-WordPress-with-MariaDB)
+   1. [Install Coolify and deploy WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/wiki/How-to-install-Coolify-and-deploy-WordPress-with-MariaDB)
 1. Markdown -
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/06%20-%20zoom_workplace_user_guide.md)
 1. XML -
