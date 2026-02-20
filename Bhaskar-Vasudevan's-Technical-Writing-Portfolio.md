@@ -27,5 +27,5 @@ The writing samples:
    1. [XML Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/07%20-%20XML%20Sample.pdf)
 1. Mindmap - [Mindmap Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/08%20-%20Mindmap.pdf) 
 1. Release Note - [Release Note Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/09%20-%20Release%20Note.pdf)
-1. Technical report - [Emissions caused by data centers](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/10%20-%20Emissions%20caused%20by%20data%20centers.pdf)
+1. Technical Report - [Emissions caused by data centers](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/10%20-%20Emissions%20caused%20by%20data%20centers.pdf)
 1. Git Book - [Pulse Mini v1.2](https://pulse-mini.gitbook.io/pulse-mini/pulse-mini-v1.2/welcome)
