@@ -17,7 +17,7 @@ The writing samples:
    1. [Install Coolify and deploy WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/wiki/How-to-install-Coolify-and-deploy-WordPress-with-MariaDB)
    1. [Install git command line client on Windows](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/18%20-%20Install%20Git%20for%20Windows%20and%20Clone%20a%20Repository.pdf)
 1. Tutorials - 
-   1. [DNS Email Records: MX, SPF, DKIM, and DMARC](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/15%20-%20Email%20DNS%20Records_%20Configuring%20MX%2C%20SPF%2C%20DKIM%20%26%20DMARC.docx)
+   1. [DNS Email Records: MX, SPF, DKIM, and DMARC](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/15%20-%20Email%20DNS%20Records_%20Configuring%20MX%2C%20SPF%2C%20DKIM%20%26%20DMARC.pdf)
    1. [DNS SRV Records: Specialised Services](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/16%20-%20SRV%20Records_%20Specialised%20Services.pdf)
 1. Datasheets -
    1. [ServeTheWorld dedicated servers datasheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/17%20-%20ServeTheWorld%20Dedicated%20Servers%20Datasheet.pdf)
