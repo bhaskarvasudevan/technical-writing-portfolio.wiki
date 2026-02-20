@@ -5,7 +5,6 @@ Welcome to the technical-writing-portfolio wiki!
 This repository contains writing samples by Bhaskar Vasudevan.
 
 The writing samples:
-1. Factsheet - [COVID-19 Factsheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/02%20-%20COVID-19%20Factsheet.pdf)
 1. Technical Articles - 
    1. [Database normalization](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/12%20-%20Database%20normalization.pdf)
    1. [Java vs Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/13%20-%20Java%20vs%20Python.pdf)
@@ -21,11 +20,12 @@ The writing samples:
    1. [DNS SRV Records: Specialised Services](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/16%20-%20SRV%20Records_%20Specialised%20Services.pdf)
 1. Datasheets -
    1. [ServeTheWorld dedicated servers datasheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/17%20-%20ServeTheWorld%20Dedicated%20Servers%20Datasheet.pdf)
+1. Technical Report - [Emissions caused by data centers](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/10%20-%20Emissions%20caused%20by%20data%20centers.pdf)
 1. Markdown -
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/06%20-%20zoom_workplace_user_guide.md)
 1. XML -
    1. [XML Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/07%20-%20XML%20Sample.pdf)
 1. Mindmap - [Mindmap Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/08%20-%20Mindmap.pdf) 
+1. Factsheet - [COVID-19 Factsheet](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/02%20-%20COVID-19%20Factsheet.pdf)
 1. Release Note - [Release Note Sample](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/09%20-%20Release%20Note.pdf)
-1. Technical Report - [Emissions caused by data centers](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/10%20-%20Emissions%20caused%20by%20data%20centers.pdf)
 1. Git Book - [Pulse Mini v1.2](https://pulse-mini.gitbook.io/pulse-mini/pulse-mini-v1.2/welcome)
