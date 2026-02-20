@@ -15,7 +15,7 @@ The writing samples:
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/05%20-%20Zoom%20Workplace%20User%20Guide.pdf)
 1. Installation guide -
    1. [Install Coolify and deploy WordPress with MariaDB](https://github.com/bhaskarvasudevan/technical-writing-portfolio/wiki/How-to-install-Coolify-and-deploy-WordPress-with-MariaDB)
-   1. [Install git command line client on Windows](18 - Install Git for Windows and Clone a Repository.pdf)
+   1. [Install git command line client on Windows](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/18%20-%20Install%20Git%20for%20Windows%20and%20Clone%20a%20Repository.pdf)
 1. Markdown -
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/06%20-%20zoom_workplace_user_guide.md)
 1. XML -
