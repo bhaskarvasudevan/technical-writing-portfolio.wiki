@@ -1,7 +1,5 @@
 Welcome to the technical-writing-portfolio wiki!
 
-
-# technical-writing-portfolio
 This repository contains writing samples by Bhaskar Vasudevan.
 
 The writing samples:
@@ -9,6 +7,9 @@ The writing samples:
    1. [Database normalization](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/12%20-%20Database%20normalization.pdf)
    1. [Java vs Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/13%20-%20Java%20vs%20Python.pdf)
    1. [Collections in Python](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/03%20-%20Collections%20in%20Python.pdf)
+1. API documentation -
+   1. [OpenWeather Current Weather API Reference](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/20%20-%20OpenWeather%20Current%20Weather%20API.md)
+   1. [Create Issue - GitHub REST API](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/21%20-%20GitHub%20Create%20Issue%20API.md)
 1. User Guides - 
    1. [WhatsApp Privacy User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/04%20-%20WhatsApp%20Privacy%20User%20Guide.pdf)
    1. [Zoom Workplace User Guide](https://github.com/bhaskarvasudevan/technical-writing-portfolio/blob/main/05%20-%20Zoom%20Workplace%20User%20Guide.pdf)
